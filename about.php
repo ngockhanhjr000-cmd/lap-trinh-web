@@ -79,6 +79,10 @@ footer { padding-top: 20px; color: #777; font-size: 13px; }
     <p><strong>Số điện thoại:</strong> <a href="tel:<?= e($phone) ?>"><?= e($phone) ?></a></p>
     <p><strong>GitHub:</strong> <a href="https://github.com/ngockhanhjr000-cmd">ngockhanhjr000-cmd</a></p>
     <p><strong>Repository học phần:</strong> <a href="https://github.com/ngockhanhjr000-cmd/lap-trinh-web">lap-trinh-web</a></p>
+    <p><strong>Repository nhóm:</strong> <a href="https://github.com/ngockhanhjr000-cmd/mini-library-management" target="_blank" rel="noopener noreferrer">
+        mini-library-management
+    </a>
+</p>
 </section>
 <footer>© <?= date('Y') ?> Nguyễn Ngọc Khánh – Bài tập thực hành Lập trình Web.</footer>
 </main>
