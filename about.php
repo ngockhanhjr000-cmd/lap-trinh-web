@@ -73,6 +73,30 @@ footer { padding-top: 20px; color: #777; font-size: 13px; }
         </ol>
         <p><strong>Công nghệ dự kiến:</strong> PHP, MySQL, PDO, MVC.</p>
     </div>
+    <div class="project">
+    <h3>Ứng dụng quản lý nhân sự</h3>
+    <p>Bài tập lớn môn Lập trình Java – Đã thực hiện.</p>
+    <p>Ứng dụng hỗ trợ quản lý thông tin nhân viên,
+        tìm kiếm và cập nhật dữ liệu nhân sự.</p>
+    <p><strong>Công nghệ:</strong> Java.</p>
+</div>
+
+<div class="project">
+    <h3>Mô hình báo cháy tự động IoT</h3>
+    <p>Bài tập lớn môn Kỹ thuật số – Đã thực hiện.</p>
+    <p>Mô hình phát hiện nguy cơ cháy và tự động
+        phát tín hiệu cảnh báo.</p>
+    <p><strong>Công nghệ:</strong> IoT, cảm biến,
+        kỹ thuật số.</p>
+</div>
+
+<div class="project">
+    <h3>Website bán hàng</h3>
+    <p>Bài tập lớn môn Thiết kế Web – Đã thực hiện.</p>
+    <p>Website giới thiệu sản phẩm, hỗ trợ người dùng
+        tra cứu và lựa chọn sản phẩm.</p>
+    <p><strong>Công nghệ:</strong> HTML, CSS, JavaScript.</p>
+</div>
 </section>
 <section>
     <h2>Liên hệ</h2>
